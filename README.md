@@ -5,7 +5,7 @@ The brand images for [vigia](https://github.com/breferrari/vigia): the mark, the
 | File | What it is |
 |---|---|
 | `logo.png` | The mark: a porthole with a radar sweep over changed lines. Square, transparent, at full size |
-| `logo-flat.png` | The mark drawn flat, without the metal shading, for places where the full mark is too detailed |
+| `logo-flat.png` | The mark in a flatter style, with simpler shading and bolder lines, for places where the full mark is too detailed. Square, transparent, 2048 wide |
 | `logo-1024.png` to `logo-16.png`, `favicon.ico` | The mark at fixed sizes. The favicon holds 16, 32 and 64 |
 | `wordmark.png`, `wordmark-light.png` | The `vigia` wordmark alone: white for dark backgrounds, dark for light ones |
 | `lockup.png`, `lockup-light.png` and their `-1200` twins | The mark beside the wordmark, transparent, at full size and 1200 wide |
